@@ -4,6 +4,7 @@ Engineering notes on Physical AI and embodied intelligence — robot learning, w
 
 ## ⭐ Featured
 
+*   [Training Robot-Use Agents with RLinf on AMD Instinct MI325X](2026/fast-rua-4b/fast-rua-4b-co-launch.blog.md)
 *   [agent-loop v0.3｜可信执行：把明确的任务交给 agent](2026/agent-loop-trust-2/trusted-execution.md)
 *   [从 human in the loop 到 human on the loop：agent-loop 低信任期复盘](2026/agent-loop-trust-1/human-on-the-loop.md) (v0.2)
 *   [先有终产物，再有管线：一个 agentic 项目 6 天 40 个 PR 的复盘（v0.1）](2026/agentic-dev-1/agentic_product_development_best_practice_v01.md)
@@ -16,6 +17,7 @@ Engineering notes on Physical AI and embodied intelligence — robot learning, w
 
 ## Robotics · VLA · World Models
 
+*   [Training Robot-Use Agents with RLinf on AMD Instinct MI325X](2026/fast-rua-4b/fast-rua-4b-co-launch.blog.md)
 *   [Learning to Fail: Failure Fidelity and Training Stability for RL inside World Models](2026/wmforge-1/learning-to-fail-wm-rl-en.md)
 *   [$93.90 to Reproduce One RoboRSI Round: What We Learned](2026/roborsi-1/blog-roborsi-one-round-rsi-en.md)
 *   [WorldLoop: Training-Free VLM as Rewards for Online RL of VLA inside World Model](2026/worldloop-1/frozen-vlm-as-reward-libero-en.md)
